@@ -1,0 +1,13 @@
+{
+  "name": "sms-service",
+  "private": true,
+  "author": {
+    "name": "Mohit Kumar",
+    "email": "rajkaran541@gmail.com"},
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "twilio": "^5.4.3"
+  }
+}

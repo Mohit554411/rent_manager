@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "devDependencies": {
+    "lerna": "^7.0.0"
+  }
+}
